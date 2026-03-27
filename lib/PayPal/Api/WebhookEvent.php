@@ -237,7 +237,7 @@ class WebhookEvent extends PayPalResourceModel
      * @param PayPalRestCall $restCall is the Rest Call Service that is used to make rest calls
      * @return WebhookEvent
      */
-    public static function get($eventId, $apiContext = null, $restCall = null)
+    public static function get($eventId, $apiContext = null, $restCall = null) : WebhookEvent
     {
         ArgumentValidator::validate($eventId, 'eventId');
         $payLoad = "";
